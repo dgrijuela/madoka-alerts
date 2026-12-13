@@ -1,0 +1,73 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Daikin Madoka",
+        "description": "Enter the Bluetooth address of the BRC1H thermostat. Pair it with this computer first (see the README).",
+        "data": {
+          "address": "Bluetooth address (MAC)",
+          "adapter": "Bluetooth adapter"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Use the form AA:BB:CC:DD:EE:FF"
+    },
+    "abort": {
+      "already_configured": "This thermostat is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Daikin Madoka alerts",
+        "data": {
+          "notify_service": "Mobile notification service (for example mobile_app_your_phone)",
+          "scan_interval": "Seconds between polls (60 to 900)",
+          "notify_on_resolved": "Also notify when an alert clears",
+          "unreachable_after": "Failed polls before reporting the thermostat as unreachable"
+        }
+      }
+    }
+  },
+  "entity": {
+    "climate": {
+      "climate": {
+        "name": "Thermostat"
+      }
+    },
+    "sensor": {
+      "indoor_temperature": {
+        "name": "Indoor temperature"
+      },
+      "outdoor_temperature": {
+        "name": "Outdoor temperature"
+      },
+      "last_error_code": {
+        "name": "Last error code"
+      }
+    },
+    "binary_sensor": {
+      "air_filter": {
+        "name": "Air filter needs cleaning"
+      },
+      "unit_error": {
+        "name": "Unit error"
+      },
+      "unit_warning": {
+        "name": "Unit warning"
+      },
+      "unit_alarm": {
+        "name": "Unit alarm"
+      },
+      "defrost": {
+        "name": "Defrosting"
+      }
+    },
+    "button": {
+      "reset_filter": {
+        "name": "Reset filter timer"
+      }
+    }
+  }
+}

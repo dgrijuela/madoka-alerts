@@ -1,0 +1,73 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Daikin Madoka",
+        "description": "Introduce la dirección Bluetooth del termostato BRC1H. Emparéjalo antes con este ordenador (ver el README).",
+        "data": {
+          "address": "Dirección Bluetooth (MAC)",
+          "adapter": "Adaptador Bluetooth"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Usa el formato AA:BB:CC:DD:EE:FF"
+    },
+    "abort": {
+      "already_configured": "Este termostato ya está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Avisos del Daikin Madoka",
+        "data": {
+          "notify_service": "Servicio de notificación del móvil (por ejemplo mobile_app_mi_movil)",
+          "scan_interval": "Segundos entre consultas (60 a 900)",
+          "notify_on_resolved": "Avisar también cuando un aviso se resuelve",
+          "unreachable_after": "Consultas fallidas antes de dar el termostato por inaccesible"
+        }
+      }
+    }
+  },
+  "entity": {
+    "climate": {
+      "climate": {
+        "name": "Termostato"
+      }
+    },
+    "sensor": {
+      "indoor_temperature": {
+        "name": "Temperatura interior"
+      },
+      "outdoor_temperature": {
+        "name": "Temperatura exterior"
+      },
+      "last_error_code": {
+        "name": "Último código de error"
+      }
+    },
+    "binary_sensor": {
+      "air_filter": {
+        "name": "Filtro del aire por limpiar"
+      },
+      "unit_error": {
+        "name": "Error de la unidad"
+      },
+      "unit_warning": {
+        "name": "Aviso de la unidad"
+      },
+      "unit_alarm": {
+        "name": "Alarma de la unidad"
+      },
+      "defrost": {
+        "name": "Desescarchando"
+      }
+    },
+    "button": {
+      "reset_filter": {
+        "name": "Reiniciar temporizador del filtro"
+      }
+    }
+  }
+}

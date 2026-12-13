@@ -1,0 +1,14 @@
+{
+  "domain": "madoka_alerts",
+  "name": "Daikin Madoka Alerts",
+  "codeowners": ["@dgrijuela"],
+  "config_flow": true,
+  "dependencies": ["bluetooth", "persistent_notification"],
+  "documentation": "https://github.com/dgrijuela/madoka-alerts",
+  "issue_tracker": "https://github.com/dgrijuela/madoka-alerts/issues",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "loggers": ["pymadoka"],
+  "requirements": ["pymadoka-ng==0.6.1"],
+  "version": "0.1.0"
+}
